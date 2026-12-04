@@ -8,7 +8,7 @@ institution: "Open to consulting roles in Voice AI"
 I'm a Senior Research Scientist working on turn-taking in full-duplex spoken dialogue systems, multimodal speech LLMs, and speech-to-speech translation.
 
 <div class="status-highlight">
-🎉 Won 3rd place in <a href="https://neural-interfaces26.github.io/tracks.html" target="_blank" rel="noopener noreferrer" data-umami-event="cta-click" data-umami-event-location="highlight-eegchallenge">Track 2 of the EEG/EMG Foundation Challenge 2026</a>! Excited to present this work at the Brain & Body Workshop, NeurIPS 2026, in Sydney, December 6–12, 2026.
+🎉 Won 2nd place in <a href="https://neural-interfaces26.github.io/tracks.html" target="_blank" rel="noopener noreferrer" data-umami-event="cta-click" data-umami-event-location="highlight-eegchallenge">Track 2 of the EEG/EMG Foundation Challenge 2026</a>! Excited to present this work at the Brain & Body Workshop, NeurIPS 2026, in Sydney, December 6–12, 2026.
 </div>
 
 <div class="status-highlight">

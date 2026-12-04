@@ -18,7 +18,7 @@ Senior Research Scientist working on turn-taking in full-duplex spoken dialogue 
 
 Open to consulting research roles in Voice AI, focused on multi-modal speech LLMs, full-duplex conversation, and speech-to-speech models.
 
-Won 3rd place in Track 2 of the EEG/EMG Foundation Challenge 2026. Presenting this work at the Brain & Body Workshop, NeurIPS 2026, in Sydney, December 6-12, 2026.
+Won 2nd place in Track 2 of the EEG/EMG Foundation Challenge 2026. Presenting this work at the Brain & Body Workshop, NeurIPS 2026, in Sydney, December 6-12, 2026.
 
 Most recently: Senior Research Scientist at Sabi (Sabi.com) (Sep 2026 - Present)
 - BCI: EEG Signal Understanding and Generation, EEG Codec Representation Learning
