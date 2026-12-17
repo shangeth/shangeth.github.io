@@ -62,6 +62,16 @@ const detailJsonLd = collection === "posts" ? {
     keywords: entry.data.tags?.join(", "),
     mainEntityOfPage: Astro.url.toString(),
 } : undefined;
+
+const citationMeta = collection === "posts" ? [
+    { name: "citation_title", content: entry.data.title },
+    { name: "citation_author", content: entry.data.author || SITE.author },
+    ...(entry.data.date ? [
+        { name: "citation_publication_date", content: entry.data.date },
+        { name: "citation_online_date", content: entry.data.date },
+    ] : []),
+    { name: "citation_language", content: "en" },
+] : [];
 ---
 
 <BaseLayout
@@ -72,6 +82,7 @@ const detailJsonLd = collection === "posts" ? {
     jsonLd={detailJsonLd}
     publishedDate={entry.data.date}
     tags={entry.data.tags}
+    citationMeta={citationMeta}
 >
     <div class="flex justify-between items-center mb-4">
         <BackLink href={detail.backHref} label={collection} />

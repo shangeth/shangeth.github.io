@@ -28,6 +28,7 @@ interface Props {
     jsonLd?: Record<string, any>;
     publishedDate?: string;
     tags?: string[];
+    citationMeta?: { name: string; content: string }[];
 }
 
 const {
@@ -39,6 +40,7 @@ const {
     jsonLd: jsonLdProp,
     publishedDate,
     tags,
+    citationMeta = [],
 } = Astro.props;
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site || SITE.website);
@@ -137,6 +139,9 @@ const jsonLd = jsonLdProp ?? {
         <meta name="description" content={description} />
         <meta name="author" content={SITE.author} />
         {tags && tags.length > 0 && <meta name="keywords" content={tags.join(", ")} />}
+
+        <!-- Google Scholar / Highwire Press citation tags -->
+        {citationMeta.map((m) => <meta name={m.name} content={m.content} />)}
 
         <!-- Open Graph / Facebook -->
         <meta property="og:type" content={ogType} />
