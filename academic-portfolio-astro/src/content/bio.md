@@ -1,11 +1,11 @@
 ---
 name: "Shangeth Rajaa"
 avatar: "avatar.jpeg"
-shortBio: "Senior Research Scientist working on Voice AI, BCI (Brain Signals), Turn-Taking, Full-Duplex Spoken Dialogue Systems, and Multi-Modal LLMs."
-institution: "Open to consulting roles in Voice AI"
+shortBio: "Senior Research Scientist working on Full-Duplex Voice AI, BCI, and Multi-Modal LLMs."
+institution: "Open to consulting roles in BCI and Voice AI"
 ---
 
-I'm a Senior Research Scientist working on turn-taking in full-duplex spoken dialogue systems, multimodal speech LLMs, and speech-to-speech translation.
+I'm a Senior Research Scientist working on Brain Foundation Models (EEG, neural codecs, multimodal BrainLLMs) and Voice AI: turn-taking in full-duplex spoken dialogue systems, multimodal speech LLMs, and speech-to-speech translation.
 
 <div class="status-highlight">
 🎉 Won 2nd place in <a href="https://neural-interfaces26.github.io/tracks.html" target="_blank" rel="noopener noreferrer" data-umami-event="cta-click" data-umami-event-location="highlight-eegchallenge">Track 2 of the EEG/EMG Foundation Challenge 2026</a>! Excited to present this work at the Brain & Body Workshop, NeurIPS 2026, in Sydney, December 6–12, 2026.

@@ -3,7 +3,7 @@ import type { SiteConfig, ThemeConfig, SettingsConfig, UmamiAnalyticsConfig, Ana
 export const SITE: SiteConfig = {
     website: "https://shangeth.com/",
     author: "Shangeth Rajaa",
-    desc: "Senior Research Scientist working on Voice AI, BCI (Brain Signals), Turn-Taking, Full-Duplex Spoken Dialogue Systems, and Multi-Modal LLMs.",
+    desc: "Senior Research Scientist working on Full-Duplex Voice AI, BCI, and Multi-Modal LLMs.",
     title: "Shangeth Rajaa",
     ogImage: "avatar.jpeg",
     twitterHandle: "@shangethr",

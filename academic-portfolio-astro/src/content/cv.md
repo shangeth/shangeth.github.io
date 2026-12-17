@@ -33,7 +33,7 @@ experience:
 education:
   - degree: "B.E. Electrical & Electronics Engineering and M.Sc. Mathematics (Dual Degree)"
     institution: "Birla Institute of Technology and Science (BITS Pilani)"
-    period: "2020"
+    period: "2021"
 ---
 
 ## Research Interests
